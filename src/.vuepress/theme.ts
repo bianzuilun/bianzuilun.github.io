@@ -1,38 +1,39 @@
 import { hopeTheme } from "vuepress-theme-hope";
 
+const site = "https://bianzuilun.github.io/";
 const notes = [
   {
-    "text": "问成功的人：哪一步差点让你放弃？",
+    "text": "哪一步让你差点不想继续？",
     "link": "/notes/user-friction/"
   },
   {
-    "text": "文章只维护一份原稿。",
+    "text": "一篇文章，只留一份改稿的地方",
     "link": "/notes/one-source/"
   },
   {
-    "text": "读完先合上，再回原文补缺口。",
+    "text": "读完先合上书",
     "link": "/notes/active-recall/"
   },
   {
-    "text": "让消息保留原始出处。",
+    "text": "每天看几条消息，也要知道它从哪来",
     "link": "/notes/source-links/"
   },
   {
-    "text": "验收留一段真机录屏。",
+    "text": "把真机验收录下来",
     "link": "/notes/device-evidence/"
   },
   {
-    "text": "AI 转录先抽查容易出错的地方。",
+    "text": "AI 转录出来的字，先挑几处听一遍",
     "link": "/notes/transcript-check/"
   },
   {
-    "text": "先找真正卡住的那一步。",
+    "text": "先把卡住的那一步弄清楚",
     "link": "/notes/find-bottleneck/"
   }
 ];
 
 export default hopeTheme({
-  hostname: "https://bianzuilun.github.io",
+  hostname: site,
   author: { name: "扁嘴伦" },
   favicon: "/favicon.svg",
   darkmode: "switch",
@@ -42,17 +43,29 @@ export default hopeTheme({
   lastUpdated: false,
   editLink: false,
   pageInfo: false,
-  displayFooter: true,
+  displayFooter: false,
   copyright: false,
-  footer: '框架参考：<a href="https://github.com/rockbenben/LearnData">LearnData</a> · VuePress Theme Hope',
-  navbar: [{ text: "笔记", link: "/#精选笔记" }, { text: "RSS", link: "/rss.xml" }],
+  navbar: [{ text: "文章", link: "/#文章" }, { text: "RSS", link: "/rss.xml" }],
   sidebar: {
-    "/notes/": [{ text: "精选笔记", collapsible: false, children: notes }],
+    "/notes/": [{ text: "文章", collapsible: false, children: notes }],
   },
   plugins: {
     blog: true,
     slimsearch: { indexContent: true },
-    feed: { rss: true, atom: true },
+    feed: { rss: true, atom: true, count: 20 },
+    seo: {
+      canonical: site,
+      jsonLd: (data, page) => {
+        if (!/^\/notes\/[^/]+\/$/.test(page.path)) return data;
+        const { image, dateModified, ...rest } = data;
+        return {
+          ...rest,
+          "@type": "BlogPosting",
+          ...(Array.isArray(image) && image.some(Boolean) ? { image: image.filter(Boolean) } : {}),
+          ...(dateModified ? { dateModified } : {}),
+        };
+      },
+    },
     sitemap: true,
     comment: false,
     icon: false,

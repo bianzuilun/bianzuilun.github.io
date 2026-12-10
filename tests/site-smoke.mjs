@@ -33,8 +33,9 @@ try {
     const errors = [];
     page.on("pageerror", error => errors.push(error.message));
     await page.goto(url, { waitUntil: "networkidle" });
-    await page.locator(".water-note-list").waitFor();
+    await page.locator(".water-note-list").first().waitFor();
     assert.equal(await page.locator(".water-note-list a").count(), 7);
+    assert.equal(await page.locator(".journal-card").count(), 2);
     assert.equal(await page.locator("#note-1").count(), 1);
     assert.equal(await page.locator("#note-7").count(), 1);
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth));
@@ -47,7 +48,7 @@ try {
     const result = page.locator('.vp-search-modal a[href*="transcript-check"]').filter({ hasText: '静默', visible: true }).first();
     await result.click();
     await page.waitForURL(/\/notes\/transcript-check\//);
-    await page.getByRole("heading", { name: "AI 转录先抽查容易出错的地方。" }).waitFor();
+    await page.getByRole("heading", { name: "AI 转录出来的字，先挑几处听一遍" }).waitFor();
     assert.ok((await page.locator("main").innerText()).includes("静默"));
     assert.deepEqual(errors, []);
     console.log(viewport.width + "px: 7 notes, no horizontal overflow, water-blue palette, Chinese body search → article.");
@@ -63,7 +64,10 @@ try {
   for (const missing of ["/reading/", "/live2d-widget/autoload.js"]) {
     assert.equal((await fetch(new URL(missing, url))).status, 404);
   }
-  console.log("Verified 7 RSS items, 7 sitemap note URLs, and no old reading page or Live2D script.");
+  const llms = await fetch(new URL("/llms.txt", url));
+  assert.equal(llms.status, 200);
+  assert.equal((await llms.text()).match(/^[-] \[.*?\]\(https:\/\/bianzuilun.github.io\/notes\//gm)?.length, 7);
+  console.log("Verified 7 RSS items, 7 sitemap note URLs, 7 article links in llms.txt, and removed pages and script.");
 } finally {
   await browser?.close();
   await new Promise((ok) => server.close(ok));
