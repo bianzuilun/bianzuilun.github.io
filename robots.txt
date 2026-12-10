@@ -1,7 +1,4 @@
-User-agent: *
-Allow: /
-Sitemap: https://bianzuilun.github.io/sitemap.xml
-
-
 User-agent:*
 Disallow:
+
+Sitemap: https://bianzuilun.github.io/sitemap.xml

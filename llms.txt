@@ -1,0 +1,17 @@
+# 扁嘴伦的个人博客
+
+> 关于读书、写作和做软件。这里记下好用的办法，也写写哪些地方值得再确认一遍。
+
+## 文章
+
+- [哪一步让你差点不想继续？](https://bianzuilun.github.io/notes/user-friction/): 试用做完了，也值得问问哪一步最难熬。
+- [一篇文章，只留一份改稿的地方](https://bianzuilun.github.io/notes/one-source/): 博客、译文和转发都从同一份定稿出发。
+- [读完先合上书](https://bianzuilun.github.io/notes/active-recall/): 用自己的话讲两句，讲不清的地方再回去看。
+- [每天看几条消息，也要知道它从哪来](https://bianzuilun.github.io/notes/source-links/): 让 RSS 收消息，让 AI 帮忙读，原文链接别丢。
+- [把真机验收录下来](https://bianzuilun.github.io/notes/device-evidence/): 录一条正常使用路径，改版后照着再走一遍。
+- [AI 转录出来的字，先挑几处听一遍](https://bianzuilun.github.io/notes/transcript-check/): 人名、数字和一段静默，比从头逐字校对更值得先听。
+- [先把卡住的那一步弄清楚](https://bianzuilun.github.io/notes/find-bottleneck/): 待办列表再长，也先看哪件事不做，后面就走不了。
+
+## 订阅
+
+- [RSS](https://bianzuilun.github.io/rss.xml)
