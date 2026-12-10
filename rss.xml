@@ -6,16 +6,31 @@
     <link>https://bianzuilun.github.io/</link>
     <description>关于读书、写作和做软件。这里记下好用的办法，也写写哪些地方值得再确认一遍。</description>
     <language>zh-CN</language>
-    <pubDate>Thu, 10 Dec 2026 20:32:45 GMT</pubDate>
-    <lastBuildDate>Thu, 10 Dec 2026 20:32:45 GMT</lastBuildDate>
+    <pubDate>Thu, 10 Dec 2026 20:37:14 GMT</pubDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:37:14 GMT</lastBuildDate>
     <generator>@vuepress/plugin-feed</generator>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <category>产品</category>
     <category>学习</category>
     <category>工作</category>
-    <category>产品</category>
+    <category>写作</category>
     <category>信息</category>
     <category>核验</category>
-    <category>写作</category>
+    <item>
+      <title>把真机验收录下来</title>
+      <link>https://bianzuilun.github.io/notes/device-evidence/</link>
+      <guid>https://bianzuilun.github.io/notes/device-evidence/</guid>
+      <source url="https://bianzuilun.github.io/rss.xml">把真机验收录下来</source>
+      <description>录一条正常使用路径，改版后照着再走一遍。</description>
+      <category>产品</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <content:encoded><![CDATA[<p>「我这边能打开」说得太快，过后很难知道到底测了哪一步。拿安卓应用举例，验收时可以录一段很普通的操作：第一次打开，看到协议，同意，输入网址，等网页出现。</p>
+<h2>录的是一条能重走的路</h2>
+<p>先记下版本号、设备型号和起点。第一次启动和已经登录过的状态不一样，别把它们混在一起。录的时候用测试账号和干净的样例，别让通知、私人标签页或密码进画面。出错了就把卡住那一段留下来，不用先重试到成功再录。</p>
+<p>下次改完，同一设备、同样的起点，再走一次。两段视频放在一起，能看出弹窗顺序有没有变、按钮有没有被挡住、操作有没有多一步。录像不是为了证明所有地方都没问题，是为了说清楚哪条路确实走过。</p>
+<p>工具：<a href="https://github.com/Genymobile/scrcpy/blob/master/doc/recording.md" target="_blank" rel="noopener noreferrer">scrcpy 官方录制说明</a>。</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>读完先合上书</title>
       <link>https://bianzuilun.github.io/notes/active-recall/</link>
@@ -47,18 +62,18 @@
 ]]></content:encoded>
     </item>
     <item>
-      <title>把真机验收录下来</title>
-      <link>https://bianzuilun.github.io/notes/device-evidence/</link>
-      <guid>https://bianzuilun.github.io/notes/device-evidence/</guid>
-      <source url="https://bianzuilun.github.io/rss.xml">把真机验收录下来</source>
-      <description>录一条正常使用路径，改版后照着再走一遍。</description>
-      <category>产品</category>
+      <title>一篇文章，只留一份改稿的地方</title>
+      <link>https://bianzuilun.github.io/notes/one-source/</link>
+      <guid>https://bianzuilun.github.io/notes/one-source/</guid>
+      <source url="https://bianzuilun.github.io/rss.xml">一篇文章，只留一份改稿的地方</source>
+      <description>博客、译文和转发都从同一份定稿出发。</description>
+      <category>写作</category>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <content:encoded><![CDATA[<p>「我这边能打开」说得太快，过后很难知道到底测了哪一步。拿安卓应用举例，验收时可以录一段很普通的操作：第一次打开，看到协议，同意，输入网址，等网页出现。</p>
-<h2>录的是一条能重走的路</h2>
-<p>先记下版本号、设备型号和起点。第一次启动和已经登录过的状态不一样，别把它们混在一起。录的时候用测试账号和干净的样例，别让通知、私人标签页或密码进画面。出错了就把卡住那一段留下来，不用先重试到成功再录。</p>
-<p>下次改完，同一设备、同样的起点，再走一次。两段视频放在一起，能看出弹窗顺序有没有变、按钮有没有被挡住、操作有没有多一步。录像不是为了证明所有地方都没问题，是为了说清楚哪条路确实走过。</p>
-<p>工具：<a href="https://github.com/Genymobile/scrcpy/blob/master/doc/recording.md" target="_blank" rel="noopener noreferrer">scrcpy 官方录制说明</a>。</p>
+      <content:encoded><![CDATA[<p>一篇文章发到博客、公众号和群里，第一回不难。麻烦在第二回：发现一条链接错了，在其中一个地方改好，过两周却忘了哪里才是对的。</p>
+<h2>先改手里的原稿</h2>
+<p>找一个自己以后能打开的地方放原稿，一个 Markdown 文件就够。新增事实、修错字、换链接，都先改那里。然后再更新你还想维护的发布页。其他平台如果只适合转发，放短摘要和原文链接，省得每处都背一份正文。</p>
+<p>请 AI 翻译或润色时，也给它同一份最新原稿。让它返回修改建议或译文，不要让它在另一份不知版本的副本上继续改。译文当然可以有自己的文件，但原文的一项事实变了，先回原文确认，再同步过去。</p>
+<p>判断这套办法有没有用很简单：隔一个月再回来，你应该还能立刻找到下手修改的那一份。</p>
 ]]></content:encoded>
     </item>
     <item>
@@ -77,23 +92,6 @@
 ]]></content:encoded>
     </item>
     <item>
-      <title>哪一步让你差点不想继续？</title>
-      <link>https://bianzuilun.github.io/notes/user-friction/</link>
-      <guid>https://bianzuilun.github.io/notes/user-friction/</guid>
-      <source url="https://bianzuilun.github.io/rss.xml">哪一步让你差点不想继续？</source>
-      <description>试用做完了，也值得问问哪一步最难熬。</description>
-      <category>产品</category>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <content:encoded><![CDATA[<p>「装到哪一步，你差点不想继续了？」比「你觉得好用吗？」更容易问到具体的事。人已经用上了，可能会说「还行」；往回问一步，才知道他刚才在权限弹窗前停了半天。</p>
-<h2>让对方按刚才的顺序说</h2>
-<p>假设你请朋友装一个新应用。他顺利打开了，你可以问：「刚才哪一步看了两遍？」「你本来想点哪里？」「后来是什么让你继续的？」别抢着解释那个按钮，也别把答案塞进问题里。先记下他指的页面和说的原话。</p>
-<p>也值得听听没做完的人。他们能告诉你在哪里走了，而做完的人往往还能说出，差一点就走的时候，是什么把他们留下来的。</p>
-<h2>改一处，再找人试</h2>
-<p>如果三个人都在同一页停住，先改那一页。下一轮用同样的任务，不提前提醒哪里改过。看他们能不能自己走过去，比再问一次「满意吗」更有用。</p>
-<p>相关阅读：<a href="https://www.penguinrandomhouse.com/books/545936/hacking-growth-by-sean-ellis-founder-of-growthhackerscom-and-morgan-brown/" target="_blank" rel="noopener noreferrer">Sean Ellis、Morgan Brown，《Hacking Growth》</a>。</p>
-]]></content:encoded>
-    </item>
-    <item>
       <title>AI 转录出来的字，先挑几处听一遍</title>
       <link>https://bianzuilun.github.io/notes/transcript-check/</link>
       <guid>https://bianzuilun.github.io/notes/transcript-check/</guid>
@@ -109,18 +107,20 @@
 ]]></content:encoded>
     </item>
     <item>
-      <title>一篇文章，只留一份改稿的地方</title>
-      <link>https://bianzuilun.github.io/notes/one-source/</link>
-      <guid>https://bianzuilun.github.io/notes/one-source/</guid>
-      <source url="https://bianzuilun.github.io/rss.xml">一篇文章，只留一份改稿的地方</source>
-      <description>博客、译文和转发都从同一份定稿出发。</description>
-      <category>写作</category>
+      <title>哪一步让你差点不想继续？</title>
+      <link>https://bianzuilun.github.io/notes/user-friction/</link>
+      <guid>https://bianzuilun.github.io/notes/user-friction/</guid>
+      <source url="https://bianzuilun.github.io/rss.xml">哪一步让你差点不想继续？</source>
+      <description>试用做完了，也值得问问哪一步最难熬。</description>
+      <category>产品</category>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <content:encoded><![CDATA[<p>一篇文章发到博客、公众号和群里，第一回不难。麻烦在第二回：发现一条链接错了，在其中一个地方改好，过两周却忘了哪里才是对的。</p>
-<h2>先改手里的原稿</h2>
-<p>找一个自己以后能打开的地方放原稿，一个 Markdown 文件就够。新增事实、修错字、换链接，都先改那里。然后再更新你还想维护的发布页。其他平台如果只适合转发，放短摘要和原文链接，省得每处都背一份正文。</p>
-<p>请 AI 翻译或润色时，也给它同一份最新原稿。让它返回修改建议或译文，不要让它在另一份不知版本的副本上继续改。译文当然可以有自己的文件，但原文的一项事实变了，先回原文确认，再同步过去。</p>
-<p>判断这套办法有没有用很简单：隔一个月再回来，你应该还能立刻找到下手修改的那一份。</p>
+      <content:encoded><![CDATA[<p>「装到哪一步，你差点不想继续了？」比「你觉得好用吗？」更容易问到具体的事。人已经用上了，可能会说「还行」；往回问一步，才知道他刚才在权限弹窗前停了半天。</p>
+<h2>让对方按刚才的顺序说</h2>
+<p>假设你请朋友装一个新应用。他顺利打开了，你可以问：「刚才哪一步看了两遍？」「你本来想点哪里？」「后来是什么让你继续的？」别抢着解释那个按钮，也别把答案塞进问题里。先记下他指的页面和说的原话。</p>
+<p>也值得听听没做完的人。他们能告诉你在哪里走了，而做完的人往往还能说出，差一点就走的时候，是什么把他们留下来的。</p>
+<h2>改一处，再找人试</h2>
+<p>如果三个人都在同一页停住，先改那一页。下一轮用同样的任务，不提前提醒哪里改过。看他们能不能自己走过去，比再问一次「满意吗」更有用。</p>
+<p>相关阅读：<a href="https://www.penguinrandomhouse.com/books/545936/hacking-growth-by-sean-ellis-founder-of-growthhackerscom-and-morgan-brown/" target="_blank" rel="noopener noreferrer">Sean Ellis、Morgan Brown，《Hacking Growth》</a>。</p>
 ]]></content:encoded>
     </item>
   </channel>

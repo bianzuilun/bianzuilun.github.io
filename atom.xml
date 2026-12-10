@@ -4,21 +4,39 @@
   <title>扁嘴伦的个人博客</title>
   <subtitle>关于读书、写作和做软件。这里记下好用的办法，也写写哪些地方值得再确认一遍。</subtitle>
   <icon>https://bianzuilun.github.io/favicon.svg</icon>
-  <updated>2026-12-10T20:32:45.033Z</updated>
+  <updated>2026-12-10T20:37:14.084Z</updated>
   <generator>@vuepress/plugin-feed</generator>
   <link rel="self" href="https://bianzuilun.github.io/atom.xml"/>
   <link rel="alternate" href="https://bianzuilun.github.io/"/>
+  <category term="产品"/>
   <category term="学习"/>
   <category term="工作"/>
-  <category term="产品"/>
+  <category term="写作"/>
   <category term="信息"/>
   <category term="核验"/>
-  <category term="写作"/>
+  <entry>
+    <title type="text">把真机验收录下来</title>
+    <id>https://bianzuilun.github.io/notes/device-evidence/</id>
+    <link href="https://bianzuilun.github.io/notes/device-evidence/"/>
+    <updated>2026-12-10T20:33:41.000Z</updated>
+    <summary type="html"><![CDATA[<p>「我这边能打开」说得太快，过后很难知道到底测了哪一步。拿安卓应用举例，验收时可以录一段很普通的操作：第一次打开，看到协议，同意，输入网址，等网页出现。</p>
+<h2>录的是一条能重走的路</h2>
+<p>先记下版本号、设备型号和起点。第一次启动和已经登录过的状态不一样，别把它们混在一起。录的时候用测试账号和干净的样例，别让通知、私人标签页或密码进画面。出错了就把卡住那一段留下来，不用先重试到成功再录。</p>
+<p>下次改完，同一设备、同样的起点，再走一次。两段视频放在一起，能看出弹窗顺序有没有变、按钮有没有被挡住、操作有没有多一步。录像不是为了证明所有地方都没问题，是为了说清楚哪条路确实走过。</p>]]></summary>
+    <content type="html"><![CDATA[<p>「我这边能打开」说得太快，过后很难知道到底测了哪一步。拿安卓应用举例，验收时可以录一段很普通的操作：第一次打开，看到协议，同意，输入网址，等网页出现。</p>
+<h2>录的是一条能重走的路</h2>
+<p>先记下版本号、设备型号和起点。第一次启动和已经登录过的状态不一样，别把它们混在一起。录的时候用测试账号和干净的样例，别让通知、私人标签页或密码进画面。出错了就把卡住那一段留下来，不用先重试到成功再录。</p>
+<p>下次改完，同一设备、同样的起点，再走一次。两段视频放在一起，能看出弹窗顺序有没有变、按钮有没有被挡住、操作有没有多一步。录像不是为了证明所有地方都没问题，是为了说清楚哪条路确实走过。</p>
+<p>工具：<a href="https://github.com/Genymobile/scrcpy/blob/master/doc/recording.md" target="_blank" rel="noopener noreferrer">scrcpy 官方录制说明</a>。</p>
+]]></content>
+    <category term="产品"/>
+    <published>2026-12-10T00:00:00.000Z</published>
+  </entry>
   <entry>
     <title type="text">读完先合上书</title>
     <id>https://bianzuilun.github.io/notes/active-recall/</id>
     <link href="https://bianzuilun.github.io/notes/active-recall/"/>
-    <updated>2026-12-10T20:25:31.000Z</updated>
+    <updated>2026-12-10T20:33:41.000Z</updated>
     <summary type="html"><![CDATA[<p>有时候一段话读起来特别顺，翻过一页却一句也讲不出来。可以先别做摘抄，把书合上，问自己两句：作者想说什么？他拿什么来证明？</p>
 <h2>卡在哪儿，就查哪儿</h2>
 <p>比如你只记得作者反对某种做法，却说不出为什么。那就回去找理由，不用从第一段重新读。找着以后再合上书讲一遍。如果还是讲不清，可能是漏了一个概念，也可能是你其实不认同他的推理。两种卡法要分开。</p>
@@ -37,7 +55,7 @@
     <title type="text">先把卡住的那一步弄清楚</title>
     <id>https://bianzuilun.github.io/notes/find-bottleneck/</id>
     <link href="https://bianzuilun.github.io/notes/find-bottleneck/"/>
-    <updated>2026-12-10T20:25:31.000Z</updated>
+    <updated>2026-12-10T20:33:41.000Z</updated>
     <summary type="html"><![CDATA[<p>几个项目一起跑的时候，很容易先挑一件立刻能动手的事。换个图标、改两句文案，都能很快打勾。可如果真正卡住的是没人拿手机装过新包，那些勾并没有让发布更近。</p>
 <h2>试着给自己写一句话</h2>
 <p>「在确认＿＿之前，＿＿还不能继续。」比如：「在确认应用能从第一次启动走到主页面之前，还不能把这个包发给别人。」如果这句话能写出来，下一步就具体了：找一台没装过的手机，走完那条路，把卡住的地方记下来。</p>
@@ -53,28 +71,29 @@
     <published>2026-12-10T00:00:00.000Z</published>
   </entry>
   <entry>
-    <title type="text">把真机验收录下来</title>
-    <id>https://bianzuilun.github.io/notes/device-evidence/</id>
-    <link href="https://bianzuilun.github.io/notes/device-evidence/"/>
-    <updated>2026-12-10T20:25:31.000Z</updated>
-    <summary type="html"><![CDATA[<p>「我这边能打开」说得太快，过后很难知道到底测了哪一步。拿安卓应用举例，验收时可以录一段很普通的操作：第一次打开，看到协议，同意，输入网址，等网页出现。</p>
-<h2>录的是一条能重走的路</h2>
-<p>先记下版本号、设备型号和起点。第一次启动和已经登录过的状态不一样，别把它们混在一起。录的时候用测试账号和干净的样例，别让通知、私人标签页或密码进画面。出错了就把卡住那一段留下来，不用先重试到成功再录。</p>
-<p>下次改完，同一设备、同样的起点，再走一次。两段视频放在一起，能看出弹窗顺序有没有变、按钮有没有被挡住、操作有没有多一步。录像不是为了证明所有地方都没问题，是为了说清楚哪条路确实走过。</p>]]></summary>
-    <content type="html"><![CDATA[<p>「我这边能打开」说得太快，过后很难知道到底测了哪一步。拿安卓应用举例，验收时可以录一段很普通的操作：第一次打开，看到协议，同意，输入网址，等网页出现。</p>
-<h2>录的是一条能重走的路</h2>
-<p>先记下版本号、设备型号和起点。第一次启动和已经登录过的状态不一样，别把它们混在一起。录的时候用测试账号和干净的样例，别让通知、私人标签页或密码进画面。出错了就把卡住那一段留下来，不用先重试到成功再录。</p>
-<p>下次改完，同一设备、同样的起点，再走一次。两段视频放在一起，能看出弹窗顺序有没有变、按钮有没有被挡住、操作有没有多一步。录像不是为了证明所有地方都没问题，是为了说清楚哪条路确实走过。</p>
-<p>工具：<a href="https://github.com/Genymobile/scrcpy/blob/master/doc/recording.md" target="_blank" rel="noopener noreferrer">scrcpy 官方录制说明</a>。</p>
+    <title type="text">一篇文章，只留一份改稿的地方</title>
+    <id>https://bianzuilun.github.io/notes/one-source/</id>
+    <link href="https://bianzuilun.github.io/notes/one-source/"/>
+    <updated>2026-12-10T20:33:41.000Z</updated>
+    <summary type="html"><![CDATA[<p>一篇文章发到博客、公众号和群里，第一回不难。麻烦在第二回：发现一条链接错了，在其中一个地方改好，过两周却忘了哪里才是对的。</p>
+<h2>先改手里的原稿</h2>
+<p>找一个自己以后能打开的地方放原稿，一个 Markdown 文件就够。新增事实、修错字、换链接，都先改那里。然后再更新你还想维护的发布页。其他平台如果只适合转发，放短摘要和原文链接，省得每处都背一份正文。</p>
+<p>请 AI 翻译或润色时，也给它同一份最新原稿。让它返回修改建议或译文，不要让它在另一份不知版本的副本上继续改。译文当然可以有自己的文件，但原文的一项事实变了，先回原文确认，再同步过去。</p>
+<p>判断这套办法有没有用很简单：隔一个月再回来，你应该还能立刻找到下手修改的那一份。</p>]]></summary>
+    <content type="html"><![CDATA[<p>一篇文章发到博客、公众号和群里，第一回不难。麻烦在第二回：发现一条链接错了，在其中一个地方改好，过两周却忘了哪里才是对的。</p>
+<h2>先改手里的原稿</h2>
+<p>找一个自己以后能打开的地方放原稿，一个 Markdown 文件就够。新增事实、修错字、换链接，都先改那里。然后再更新你还想维护的发布页。其他平台如果只适合转发，放短摘要和原文链接，省得每处都背一份正文。</p>
+<p>请 AI 翻译或润色时，也给它同一份最新原稿。让它返回修改建议或译文，不要让它在另一份不知版本的副本上继续改。译文当然可以有自己的文件，但原文的一项事实变了，先回原文确认，再同步过去。</p>
+<p>判断这套办法有没有用很简单：隔一个月再回来，你应该还能立刻找到下手修改的那一份。</p>
 ]]></content>
-    <category term="产品"/>
+    <category term="写作"/>
     <published>2026-12-10T00:00:00.000Z</published>
   </entry>
   <entry>
     <title type="text">每天看几条消息，也要知道它从哪来</title>
     <id>https://bianzuilun.github.io/notes/source-links/</id>
     <link href="https://bianzuilun.github.io/notes/source-links/"/>
-    <updated>2026-12-10T20:25:31.000Z</updated>
+    <updated>2026-12-10T20:33:41.000Z</updated>
     <summary type="html"><![CDATA[<p>同一条产品更新，可以被十个号转一遍。看了一圈，最后想确认「到底哪天开始」，还是得找到公告。订阅的时候，可以把这一步提前做。</p>
 <h2>先订原发布方</h2>
 <p>比如只关心几项软件的更新，就从项目公告、发布记录或作者博客开始。它们有 RSS 就订 RSS。没有的话，先留原站入口，不必为了补一条订阅去折腾一个总会坏的抓取规则。</p>
@@ -90,32 +109,10 @@
     <published>2026-12-10T00:00:00.000Z</published>
   </entry>
   <entry>
-    <title type="text">哪一步让你差点不想继续？</title>
-    <id>https://bianzuilun.github.io/notes/user-friction/</id>
-    <link href="https://bianzuilun.github.io/notes/user-friction/"/>
-    <updated>2026-12-10T20:25:31.000Z</updated>
-    <summary type="html"><![CDATA[<p>「装到哪一步，你差点不想继续了？」比「你觉得好用吗？」更容易问到具体的事。人已经用上了，可能会说「还行」；往回问一步，才知道他刚才在权限弹窗前停了半天。</p>
-<h2>让对方按刚才的顺序说</h2>
-<p>假设你请朋友装一个新应用。他顺利打开了，你可以问：「刚才哪一步看了两遍？」「你本来想点哪里？」「后来是什么让你继续的？」别抢着解释那个按钮，也别把答案塞进问题里。先记下他指的页面和说的原话。</p>
-<p>也值得听听没做完的人。他们能告诉你在哪里走了，而做完的人往往还能说出，差一点就走的时候，是什么把他们留下来的。</p>
-<h2>改一处，再找人试</h2>
-<p>如果三个人都在同一页停住，先改那一页。下一轮用同样的任务，不提前提醒哪里改过。看他们能不能自己走过去，比再问一次「满意吗」更有用。</p>]]></summary>
-    <content type="html"><![CDATA[<p>「装到哪一步，你差点不想继续了？」比「你觉得好用吗？」更容易问到具体的事。人已经用上了，可能会说「还行」；往回问一步，才知道他刚才在权限弹窗前停了半天。</p>
-<h2>让对方按刚才的顺序说</h2>
-<p>假设你请朋友装一个新应用。他顺利打开了，你可以问：「刚才哪一步看了两遍？」「你本来想点哪里？」「后来是什么让你继续的？」别抢着解释那个按钮，也别把答案塞进问题里。先记下他指的页面和说的原话。</p>
-<p>也值得听听没做完的人。他们能告诉你在哪里走了，而做完的人往往还能说出，差一点就走的时候，是什么把他们留下来的。</p>
-<h2>改一处，再找人试</h2>
-<p>如果三个人都在同一页停住，先改那一页。下一轮用同样的任务，不提前提醒哪里改过。看他们能不能自己走过去，比再问一次「满意吗」更有用。</p>
-<p>相关阅读：<a href="https://www.penguinrandomhouse.com/books/545936/hacking-growth-by-sean-ellis-founder-of-growthhackerscom-and-morgan-brown/" target="_blank" rel="noopener noreferrer">Sean Ellis、Morgan Brown，《Hacking Growth》</a>。</p>
-]]></content>
-    <category term="产品"/>
-    <published>2026-12-10T00:00:00.000Z</published>
-  </entry>
-  <entry>
     <title type="text">AI 转录出来的字，先挑几处听一遍</title>
     <id>https://bianzuilun.github.io/notes/transcript-check/</id>
     <link href="https://bianzuilun.github.io/notes/transcript-check/"/>
-    <updated>2026-12-10T20:25:31.000Z</updated>
+    <updated>2026-12-10T20:33:41.000Z</updated>
     <summary type="html"><![CDATA[<p>访谈转成文字后，很容易直接开始编辑。可一段话读起来像人说的，不代表录音里真的有这句话。尤其是安静、杂音和好几个人抢着说话的地方，转出来的字有时比原声更完整。</p>
 <h2>先抽几段最容易出错的</h2>
 <p>先回听你准备引用的原话。再听人名、数字、日期，以及看起来不该有字的一段静默。比如转录写着「周四交」，就跳到那一秒，自己听听说的是周四还是周五。听不清就标「听不清」，别让 AI 补一个顺口的答案。</p>
@@ -131,22 +128,25 @@
     <published>2026-12-10T00:00:00.000Z</published>
   </entry>
   <entry>
-    <title type="text">一篇文章，只留一份改稿的地方</title>
-    <id>https://bianzuilun.github.io/notes/one-source/</id>
-    <link href="https://bianzuilun.github.io/notes/one-source/"/>
-    <updated>2026-12-10T20:25:31.000Z</updated>
-    <summary type="html"><![CDATA[<p>一篇文章发到博客、公众号和群里，第一回不难。麻烦在第二回：发现一条链接错了，在其中一个地方改好，过两周却忘了哪里才是对的。</p>
-<h2>先改手里的原稿</h2>
-<p>找一个自己以后能打开的地方放原稿，一个 Markdown 文件就够。新增事实、修错字、换链接，都先改那里。然后再更新你还想维护的发布页。其他平台如果只适合转发，放短摘要和原文链接，省得每处都背一份正文。</p>
-<p>请 AI 翻译或润色时，也给它同一份最新原稿。让它返回修改建议或译文，不要让它在另一份不知版本的副本上继续改。译文当然可以有自己的文件，但原文的一项事实变了，先回原文确认，再同步过去。</p>
-<p>判断这套办法有没有用很简单：隔一个月再回来，你应该还能立刻找到下手修改的那一份。</p>]]></summary>
-    <content type="html"><![CDATA[<p>一篇文章发到博客、公众号和群里，第一回不难。麻烦在第二回：发现一条链接错了，在其中一个地方改好，过两周却忘了哪里才是对的。</p>
-<h2>先改手里的原稿</h2>
-<p>找一个自己以后能打开的地方放原稿，一个 Markdown 文件就够。新增事实、修错字、换链接，都先改那里。然后再更新你还想维护的发布页。其他平台如果只适合转发，放短摘要和原文链接，省得每处都背一份正文。</p>
-<p>请 AI 翻译或润色时，也给它同一份最新原稿。让它返回修改建议或译文，不要让它在另一份不知版本的副本上继续改。译文当然可以有自己的文件，但原文的一项事实变了，先回原文确认，再同步过去。</p>
-<p>判断这套办法有没有用很简单：隔一个月再回来，你应该还能立刻找到下手修改的那一份。</p>
+    <title type="text">哪一步让你差点不想继续？</title>
+    <id>https://bianzuilun.github.io/notes/user-friction/</id>
+    <link href="https://bianzuilun.github.io/notes/user-friction/"/>
+    <updated>2026-12-10T20:33:41.000Z</updated>
+    <summary type="html"><![CDATA[<p>「装到哪一步，你差点不想继续了？」比「你觉得好用吗？」更容易问到具体的事。人已经用上了，可能会说「还行」；往回问一步，才知道他刚才在权限弹窗前停了半天。</p>
+<h2>让对方按刚才的顺序说</h2>
+<p>假设你请朋友装一个新应用。他顺利打开了，你可以问：「刚才哪一步看了两遍？」「你本来想点哪里？」「后来是什么让你继续的？」别抢着解释那个按钮，也别把答案塞进问题里。先记下他指的页面和说的原话。</p>
+<p>也值得听听没做完的人。他们能告诉你在哪里走了，而做完的人往往还能说出，差一点就走的时候，是什么把他们留下来的。</p>
+<h2>改一处，再找人试</h2>
+<p>如果三个人都在同一页停住，先改那一页。下一轮用同样的任务，不提前提醒哪里改过。看他们能不能自己走过去，比再问一次「满意吗」更有用。</p>]]></summary>
+    <content type="html"><![CDATA[<p>「装到哪一步，你差点不想继续了？」比「你觉得好用吗？」更容易问到具体的事。人已经用上了，可能会说「还行」；往回问一步，才知道他刚才在权限弹窗前停了半天。</p>
+<h2>让对方按刚才的顺序说</h2>
+<p>假设你请朋友装一个新应用。他顺利打开了，你可以问：「刚才哪一步看了两遍？」「你本来想点哪里？」「后来是什么让你继续的？」别抢着解释那个按钮，也别把答案塞进问题里。先记下他指的页面和说的原话。</p>
+<p>也值得听听没做完的人。他们能告诉你在哪里走了，而做完的人往往还能说出，差一点就走的时候，是什么把他们留下来的。</p>
+<h2>改一处，再找人试</h2>
+<p>如果三个人都在同一页停住，先改那一页。下一轮用同样的任务，不提前提醒哪里改过。看他们能不能自己走过去，比再问一次「满意吗」更有用。</p>
+<p>相关阅读：<a href="https://www.penguinrandomhouse.com/books/545936/hacking-growth-by-sean-ellis-founder-of-growthhackerscom-and-morgan-brown/" target="_blank" rel="noopener noreferrer">Sean Ellis、Morgan Brown，《Hacking Growth》</a>。</p>
 ]]></content>
-    <category term="写作"/>
+    <category term="产品"/>
     <published>2026-12-10T00:00:00.000Z</published>
   </entry>
 </feed>
