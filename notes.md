@@ -1,9 +1,0 @@
-# 扁嘴伦的个人笔记
-
-1. **问成功的人：哪一步差点让你放弃？** 他们走过完整流程，能说出差点卡住的地方，也能说清后来为什么继续。比如让试用者装完一次应用，再问哪一步最没把握，不必先让 AI 猜用户为什么流失。[旧版《市场营销》·增长黑客](https://github.com/bianzuilun/bianzuilun.github.io/blob/4516d6c7d43757b1c8bc291244df5b5cb7c5e575/docs/reading/3_%E7%AE%A1%E7%90%86/%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80.md#增长黑客)
-2. **文章只维护一份原稿。** 原作者在多个平台分别改稿，最后版本对不上。今天可以让人和 AI 都从同一份本地 Markdown 改，发布版和译文也从它出发。这个做法，正好适合你现在准备重做个人博客。[旧版《WordPress 博客管理方案》·博客探索](https://github.com/bianzuilun/bianzuilun.github.io/blob/4516d6c7d43757b1c8bc291244df5b5cb7c5e575/docs/_posts/2022-06-07-blog_md_to_wordpress.md#博客探索)
-3. **读完先合上，再回原文补缺口。** 用两句话说清作者的结论和理由，卡在哪儿就回去查哪儿。让 AI 当听众，指出你漏了哪一步，而不是替你读完。[旧版《读书笔记》·费曼技巧](https://github.com/bianzuilun/bianzuilun.github.io/blob/4516d6c7d43757b1c8bc291244df5b5cb7c5e575/docs/reading/README.md#费曼技巧)
-4. **让消息保留原始出处。** 旧站用 RSS 把分散的更新放在一起。今天可先订你信得过的官方更新，再让 AI 摘要，每条保留日期和原文链接。不沿用旧站的「永久」订阅地址。[旧版《RSS 汇总篇》](https://github.com/bianzuilun/bianzuilun.github.io/blob/4516d6c7d43757b1c8bc291244df5b5cb7c5e575/docs/_posts/2022-03-17-rss_persistent_link_collection.md)
-5. **验收留一段真机录屏。** 旧站写的是安卓投屏和录制；今天把它用来记录一条完整流程，例如轻页首次打开、同意协议、进入网页。下次改版重跑同一路径，比一句「测试通过」更容易核对。[旧版《scrcpy 投屏》·屏幕录制](https://github.com/bianzuilun/bianzuilun.github.io/blob/4516d6c7d43757b1c8bc291244df5b5cb7c5e575/docs/_posts/2019-08-26-scrcpy_screen_projection.md#屏幕录制)
-6. **AI 转录先抽查容易出错的地方。** 旧站记录了静默时也可能冒出字幕。遇到重要录音，优先回听静默、专名、数字，再决定哪些文字可以引用；不抄旧模型参数。[旧版《Whisper 字幕》·幻听参数](https://github.com/bianzuilun/bianzuilun.github.io/blob/4516d6c7d43757b1c8bc291244df5b5cb7c5e575/docs/_posts/2022-11-18-whisper_ai_subtitles.md#幻听参数)
-7. **先找真正卡住的那一步。** 旧读书笔记建议先找限制因素。几个项目同时推进时，先问「现在缺哪样东西，后面的活才做得下去？」如果卡在实机验收，继续让 AI 增加功能并不会清掉这个阻塞。[旧版《吃掉那只青蛙》·最关键的限制因素](https://github.com/bianzuilun/bianzuilun.github.io/blob/4516d6c7d43757b1c8bc291244df5b5cb7c5e575/docs/reading/0_%E8%87%AA%E6%88%91%E6%8F%90%E5%8D%87/%E5%90%83%E6%8E%89%E9%82%A3%E5%8F%AA%E9%9D%92%E8%9B%99.md#找到最关键的限制因素)

@@ -1,0 +1,40 @@
+:root {
+  --water-wash: linear-gradient(140deg, #f7fcff 0%, #d9eef9 100%);
+  --water-panel: #f8fcff;
+}
+[data-theme="dark"] {
+  --water-wash: linear-gradient(140deg, #1d3647 0%, #203f56 100%);
+  --water-panel: #1b3244;
+}
+.water-intro {
+  background: var(--water-wash);
+  border: 1px solid var(--vp-c-border);
+  border-radius: 1rem;
+  padding: clamp(1rem, 4vw, 2rem);
+  margin-block: 1.2rem 2rem;
+}
+.water-intro p { margin: 0; }
+.water-intro p + p { margin-top: .35rem; }
+.water-eyebrow { color: var(--vp-c-accent); font-size: .84rem; font-weight: 700; letter-spacing: .08em; }
+.water-note-list {
+  list-style: none;
+  padding: 0 !important;
+  display: grid;
+  gap: .6rem;
+}
+.water-note-list li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .85rem;
+  padding: .8rem 1rem;
+  border: 1px solid var(--vp-c-border);
+  border-radius: .7rem;
+  background: var(--water-panel);
+  scroll-margin-top: 5rem;
+}
+.water-note-list li span { flex: none; font-size: .82rem; color: var(--vp-c-text-mute); }
+.water-note-list a:focus-visible { outline: 2px solid var(--vp-c-accent); outline-offset: .2rem; }
+@media (max-width: 450px) {
+  .water-note-list li { padding-inline: .7rem; gap: .5rem; }
+}

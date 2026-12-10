@@ -1,21 +1,21 @@
 # 扁嘴伦的个人笔记
 
-个人博客首页只保留已选的 7 条短笔记。内容只在 `notes.md` 里维护；来源链接指向改版前的固定版本。旧 LearnData 模板、旧文章、第三方脚本和右下角小人不在当前站点中。
+用 LearnData 的框架组合：VuePress、VuePress Theme Hope、SlimSearch。仅保留七篇简短笔记。主题为浅水蓝，支持深色模式。搜索索引在构建时从本站正文生成，不接外部搜索服务。没有 Live2D、统计或评论脚本。
 
-## 本地构建
+## 本地编辑
 
-使用 Python 3，无需安装依赖：
+每条笔记只在 `src/notes/<slug>/README.md` 中维护。首页保留七个导航入口和原有的 `#note-1` 至 `#note-7` 锚点。
 
 ```sh
-python3 build.py
-python3 -m http.server --bind 127.0.0.1 --directory dist 8000
+npm ci
+npm run docs:dev
+npm run docs:build
 ```
 
-在浏览器打开 http://127.0.0.1:8000/ 。GitHub Pages 沿用 `gh-pages` 分支根目录发布，只部署 `dist` 内的文件，不部署源码和备份。新增笔记时，在 `notes.md` 添加编号、加粗标题、正文和末尾来源链接；按条目顺序保留旧编号，以免旧锚点失效。
+GitHub Pages 仍然从 `gh-pages` 根目录发布构建结果 `src/.vuepress/dist`。本地测试的系统 Chrome 路径可用 `CHROME_PATH` 指定，先构建，再运行 `npm run test:browser`。
 
-## 改版前备份
+## 来源和回滚
 
-- 原始源码：`backup/personal-blog-source-20261210`
-- 原始站点：`backup/personal-blog-pages-20261210`
-
-若要恢复旧版，分别将备份标签对应的文件树作为新的提交恢复到 `main` 和 `gh-pages`，保留历史，不强推。也可以用同次备份的 Git bundle 在空目录恢复。
+- 框架配置参考 [LearnData](https://github.com/rockbenben/LearnData)，原文来源逐条列在笔记下方。
+- 改版前旧站备份：`backup/personal-blog-source-20261210` 和 `backup/personal-blog-pages-20261210`。
+- 回到上一版：分别撤销 `main` 和 `gh-pages` 的本次提交，不强推。
