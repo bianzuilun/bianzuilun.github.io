@@ -43,9 +43,10 @@ export default hopeTheme({
   lastUpdated: false,
   editLink: false,
   pageInfo: false,
-  displayFooter: false,
+  displayFooter: true,
+  footer: '<a class="journal-rss" href="/rss.xml">订阅 RSS</a>',
   copyright: false,
-  navbar: [{ text: "文章", link: "/#文章" }, { text: "RSS", link: "/rss.xml" }],
+  navbar: [],
   sidebar: {
     "/notes/": [{ text: "文章", collapsible: false, children: notes }],
   },

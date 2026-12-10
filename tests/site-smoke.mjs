@@ -36,6 +36,12 @@ try {
     await page.locator(".water-note-list").first().waitFor();
     assert.equal(await page.locator(".water-note-list a").count(), 7);
     assert.equal(await page.locator(".journal-card").count(), 2);
+    assert.equal(await page.locator(".vp-navbar").count(), 0);
+    assert.equal(await page.locator(".journal-search .vp-search-button").count(), 1);
+    const subscription = page.locator(".journal-rss");
+    assert.equal(await subscription.count(), 1);
+    assert.equal(await subscription.getAttribute("href"), "/rss.xml");
+    assert.equal(await subscription.evaluate(el => !!el.closest("footer")), true);
     assert.equal(await page.locator("#note-1").count(), 1);
     assert.equal(await page.locator("#note-7").count(), 1);
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth));
@@ -51,6 +57,11 @@ try {
     await page.getByRole("heading", { name: "AI 转录出来的字，先挑几处听一遍" }).waitFor();
     assert.ok((await page.locator("main").innerText()).includes("静默"));
     assert.deepEqual(errors, []);
+    await page.goto(url, { waitUntil: "networkidle" });
+    const feedNavigation = page.waitForResponse(r => new URL(r.url()).pathname === "/rss.xml" && r.request().isNavigationRequest());
+    await page.locator(".journal-rss").click();
+    assert.equal((await feedNavigation).status(), 200);
+    await page.waitForURL("**/rss.xml");
     console.log(viewport.width + "px: 7 notes, no horizontal overflow, water-blue palette, Chinese body search → article.");
     await page.close();
   }

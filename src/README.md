@@ -3,13 +3,14 @@ title: 扁嘴伦的个人博客
 description: "关于读书、写作和做软件。这里记下好用的办法，也写写哪些地方值得再确认一遍。"
 article: false
 sidebar: false
+navbar: false
 pageInfo: false
 index: false
 ---
 
 <section class="journal-intro" aria-label="博客简介">
 <p>关于读书、写作和做软件。这里记下好用的办法，也写写哪些地方值得再确认一遍。</p>
-<a class="journal-rss" href="/rss.xml">订阅 RSS <span aria-hidden="true">↗</span></a>
+<div class="journal-search"><SearchBox /></div>
 </section>
 
 ## 可以先读这两篇
